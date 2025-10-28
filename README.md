@@ -1,8 +1,8 @@
 # Repozytorium ucznia
 
 ## 🧑‍🎓 Dane ucznia
-- **Imię i nazwisko:** [Wpisz swoje imię i nazwisko]
-- **Klasa:** [np. 1A]
+- **Imię i nazwisko:** [Wiktor Zaryczanski]
+- **Klasa:** [7b]
 - **Rok szkolny:** [np. 2025/2026]
 
 ---
